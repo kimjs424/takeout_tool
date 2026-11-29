@@ -10,7 +10,6 @@ takeout_backup/
 takeout_json_backup/
 takeout_viewer_cache/
 takeout_viewer_models/
-takeout_viewer_models - 복사본/
 
 # 로그 · DB · 개인 설정 및 분석 캐시
 *.jsonl
